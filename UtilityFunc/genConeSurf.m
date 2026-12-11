@@ -116,6 +116,6 @@ function [V, F] = genConeSurf(pnt, dir, smallR, bigR, height, nTheta)
     end
     
     % Rotate and translate    
-    R = rotMatA2BR([0 0 1], dir);
+    R = rotMatA2B([0 0 1], dir);
     V = (Vlocal*R.') + pnt;
 end
