@@ -66,7 +66,6 @@ classdef Cone < Feature
         bigR (1,1) double {mustBeFinite, mustBeReal, mustBeNonNan}
         height (1,1) {mustBeFinite, mustBeReal, mustBeNonNan}
         taperRatio (1,1) double {mustBeFinite, mustBeReal, mustBeNonNan}
-        %taperRatioA (1,1) double {mustBeFinite, mustBeReal, mustBeNonNan}
         fitInfo struct = struct()
     end
 
