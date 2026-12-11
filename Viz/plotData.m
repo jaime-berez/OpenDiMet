@@ -42,7 +42,7 @@ function varargout = plotData(data, opts)
         data (:,3) double
         opts.markerColor (:,3) double = [0 0.4470 0.7410]
         opts.markerStyle (1,1) string = "o"
-        opts.markerSize (1,1) double {mustBePositive} = 300
+        opts.markerSize (1,1) double {mustBePositive} = 3
         opts.dataLabel (1,1) string = ""
         opts.ax = []
         opts.handleVisibility (1,1) string = "on"

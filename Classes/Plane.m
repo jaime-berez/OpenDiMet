@@ -365,7 +365,7 @@ classdef Plane < Feature
             [~, idx] = min(eigVals);
 
             dir = eigVec(:, idx).';
-            dir = dir / norm(dir);
+            %dir = dir / norm(dir);
             dir = Plane.normalizeNormal(dir);
 
             residuals = dataT * dir.';
